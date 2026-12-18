@@ -1,0 +1,15 @@
+# docker compose up --build   ->   http://localhost:8000
+services:
+  support-agent:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      WORKERS: "2"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-}"   # empty = offline demo model
+    volumes: ["inbox_state:/srv/state"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    mem_limit: 1g
+    restart: unless-stopped
+volumes:
+  inbox_state: {}

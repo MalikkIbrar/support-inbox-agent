@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support Inbox Agent — live panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">✉</span><div><h1>Support Inbox Agent</h1><p>24/7 AI support desk · live panel</p></div></div>
+  <div class="top-right">
+    <span id="llm" class="chip">model: …</span>
+    <span id="conn" class="chip off" data-testid="conn">connecting</span>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="workers-card">
+    <div class="card-head"><h2>Workers</h2>
+      <div class="actions">
+        <button id="btn-inject" data-testid="inject">+ Inject 5 emails</button>
+        <button id="btn-hang" class="warn" data-testid="hang">Freeze next worker</button>
+        <button id="btn-kill" class="danger" data-testid="kill">Kill worker (kill -9)</button>
+      </div>
+    </div>
+    <div id="workers" data-testid="workers"></div>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="board" id="board" data-testid="board"></section>
+
+  <section class="bottom">
+    <div class="card"><div class="card-head"><h2>Selected email</h2></div><div id="detail" data-testid="detail" class="detail muted">Click an email to see how the agent handled it.</div></div>
+    <div class="card"><div class="card-head"><h2>Live feed</h2></div><ul id="feed" data-testid="feed"></ul></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

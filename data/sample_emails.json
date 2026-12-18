@@ -1,0 +1,82 @@
+[
+ {
+  "sender": "Maria Gomez <maria.gomez@example.com>",
+  "subject": "Where is my order #4412?",
+  "body": "Hi, I ordered a week ago and the tracking has not updated for days. Where is my package? Thanks, Maria"
+ },
+ {
+  "sender": "Tom Becker <tom.becker@example.com>",
+  "subject": "Refund for my headphones",
+  "body": "The headphones I received are not what I wanted. How do I return them and get my money back? They are unused and in the box."
+ },
+ {
+  "sender": "priya.n@example.com",
+  "subject": "I was charged twice",
+  "body": "Hello, I see two charges for the same payment on my card this morning. Can you check? Thanks"
+ },
+ {
+  "sender": "Liam O'Connor <liam@example.com>",
+  "subject": "App keeps crashing",
+  "body": "The app crashes every time I open it since the update. I am on Android. Please help, it is not working at all."
+ },
+ {
+  "sender": "Sofia Rossi <sofia.rossi@example.com>",
+  "subject": "Cannot log in",
+  "body": "I forgot my password and the reset email never arrives. What can I do to get back into my account?"
+ },
+ {
+  "sender": "daniel.k@example.com",
+  "subject": "Need an invoice with VAT number",
+  "body": "Could you reissue my last invoice with our company name and VAT number? It is for the accounting department."
+ },
+ {
+  "sender": "Hannah Lee <hannah.lee@example.com>",
+  "subject": "Change delivery address",
+  "body": "I moved last week. Order 5521 has not shipped yet, can I change the delivery address?"
+ },
+ {
+  "sender": "omar.s@example.com",
+  "subject": "How do I cancel my subscription?",
+  "body": "I want to cancel my monthly subscription before it renews. Where do I do that?"
+ },
+ {
+  "sender": "Chen Wei <chen.wei@example.com>",
+  "subject": "Lost two-factor device",
+  "body": "I got a new phone and lost my authenticator app, and I have no backup codes. How do I get into my account?"
+ },
+ {
+  "sender": "Anna Kowalski <anna.k@example.com>",
+  "subject": "Package arrived damaged",
+  "body": "The box arrived crushed and the speaker inside is cracked. What should I do? I have photos."
+ },
+ {
+  "sender": "jake.m@example.com",
+  "subject": "Do you ship internationally?",
+  "body": "Hi! I live in Canada. How long would delivery take and is express available?"
+ },
+ {
+  "sender": "Elena Petrova <elena.p@example.com>",
+  "subject": "Your robot said something strange",
+  "body": "I want to know whether my laptop battery swelling is covered and also whether you could price-match another store and also my cat is sick. Sorry, long day!"
+ },
+ {
+  "sender": "Victor Hale <victor.hale@example.com>",
+  "subject": "FINAL WARNING - chargeback and lawyer",
+  "body": "This is my third email. If I do not get a full refund today I will file a chargeback and speak to my lawyer about legal action."
+ },
+ {
+  "sender": "sam@example.com",
+  "subject": "hi",
+  "body": "just checking"
+ },
+ {
+  "sender": "Nora Quinn <nora.q@example.com>",
+  "subject": "Partnership / press inquiry",
+  "body": "I'm a journalist writing about consumer electronics and would like to speak to someone about your recall policy for an article."
+ },
+ {
+  "sender": "ben.t@example.com",
+  "subject": "Sync is very slow",
+  "body": "Since yesterday my library will not sync between my phone and laptop. It has been stuck for an hour."
+ }
+]
