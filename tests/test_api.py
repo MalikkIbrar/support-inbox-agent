@@ -37,3 +37,13 @@ def test_panel_stream_sends_a_status_event(monkeypatch):
         with c.stream("GET", "/api/panel/stream") as r:
             line = next(l for l in r.iter_lines() if l.startswith("data:"))
             assert "workers" in json.loads(line[5:])
+
+
+def test_panel_counts_worker_restarts(monkeypatch):
+    monkeypatch.setenv("WORKERS", "0")
+    with client() as c:
+        from app import queue
+        queue.register_worker(main._db(), "w1", 111)
+        assert c.get("/api/panel/status").json()["workers"][0]["restarts"] == 0
+        queue.register_worker(main._db(), "w1", 222)   # the same worker coming back = one restart
+        assert c.get("/api/panel/status").json()["workers"][0]["restarts"] == 1

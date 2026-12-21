@@ -113,7 +113,7 @@ def panel_snapshot() -> dict:
             st = "stopped"
         workers.append({"id": w["id"], "type": "support-agent", "state": st, "current_job_id": str(w["current_email_id"]) if w["current_email_id"] else None,
                         "last_heartbeat": w["last_heartbeat"], "rate_limit_reset_at": None,
-                        "processed": w["processed"], "restarts": max(0, w["restarts"] - 1)})
+                        "processed": w["processed"], "restarts": w["restarts"]})
     jobs = []
     for e in db.list_emails(100):
         outcome = {"done": "reply drafted", "escalated": "escalated to human"}.get(e["state"])
